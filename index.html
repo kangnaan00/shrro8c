@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>착한구두 겨울 대구</title>
+<style>
+  :root {
+    --bg: #f8f8f8;
+    --card: #ffffff;
+    --border: #e8e8e8;
+    --text: #1a1a1a;
+    --sub: #666;
+    --accent: #2b6cb0;
+    --tag-bg: #ebf4ff;
+    --tag: #2b6cb0;
+    --bar-bg: #e2e8f0;
+    --bar-fill: #2b6cb0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f0f0f;
+      --card: #1a1a1a;
+      --border: #2a2a2a;
+      --text: #f0f0f0;
+      --sub: #999;
+      --accent: #63b3ed;
+      --tag-bg: #1a2a3a;
+      --tag: #63b3ed;
+      --bar-bg: #2a2a2a;
+      --bar-fill: #63b3ed;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f0f0f;
+    --card: #1a1a1a;
+    --border: #2a2a2a;
+    --text: #f0f0f0;
+    --sub: #999;
+    --accent: #63b3ed;
+    --tag-bg: #1a2a3a;
+    --tag: #63b3ed;
+    --bar-bg: #2a2a2a;
+    --bar-fill: #63b3ed;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, 'Apple SD Gothic Neo', sans-serif; padding: 20px 16px 48px; }
+  h1 { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+  .meta { font-size: 13px; color: var(--sub); margin-bottom: 20px; }
+  .budget-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+  .budget-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .budget-label { font-size: 13px; color: var(--sub); }
+  .budget-nums { font-size: 15px; font-weight: 600; }
+  .budget-nums span { font-size: 12px; color: var(--sub); font-weight: 400; margin-left: 4px; }
+  .bar-wrap { background: var(--bar-bg); border-radius: 4px; height: 6px; }
+  .bar-fill { background: var(--bar-fill); border-radius: 4px; height: 6px; }
+  .pct { font-size: 12px; color: var(--accent); font-weight: 600; margin-top: 6px; text-align: right; }
+  .cards { display: flex; flex-direction: column; gap: 12px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+  .card-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 10px; }
+  .handle { font-size: 15px; font-weight: 700; }
+  .amount { font-size: 14px; font-weight: 600; color: var(--accent); }
+  .stats { display: flex; gap: 10px; }
+  .stat { flex: 1; background: var(--tag-bg); border-radius: 8px; padding: 8px 10px; }
+  .stat-label { font-size: 11px; color: var(--sub); margin-bottom: 2px; }
+  .stat-value { font-size: 15px; font-weight: 700; color: var(--accent); }
+  .stat-unit { font-size: 11px; color: var(--sub); font-weight: 400; }
+  .total-row {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .total-label { font-size: 13px; color: var(--sub); }
+  .total-val { font-size: 18px; font-weight: 700; }
+</style>
+</head>
+<body>
+<h1>착한구두 겨울 대구</h1>
+<p class="meta">대구동성로 · 클로이 · 2026 겨울</p>
+
+<div class="budget-box">
+  <div class="budget-row">
+    <span class="budget-label">예산</span>
+    <span class="budget-nums">250만원</span>
+  </div>
+  <div class="budget-row" style="margin-bottom:8px">
+    <span class="budget-label">사용</span>
+    <span class="budget-nums">250만원 <span>/ 6명</span></span>
+  </div>
+  <div class="bar-wrap"><div class="bar-fill" style="width:100%"></div></div>
+  <p class="pct">100% 사용</p>
+</div>
+
+<div class="cards">
+
+  <a class="card" href="https://www.instagram.com/jijunghappy/" target="_blank">
+    <div class="card-top">
+      <span class="handle">@jijunghappy</span>
+      <span class="amount">40만원</span>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">CPV</div>
+        <div class="stat-value">6.1<span class="stat-unit">원</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">저장공유단가</div>
+        <div class="stat-value">501<span class="stat-unit">원</span></div>
+      </div>
+    </div>
+  </a>
+
+  <a class="card" href="https://www.instagram.com/m.m_jyori/" target="_blank">
+    <div class="card-top">
+      <span class="handle">@m.m_jyori</span>
+      <span class="amount">60만원</span>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">CPV</div>
+        <div class="stat-value">10.0<span class="stat-unit">원</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">저장공유단가</div>
+        <div class="stat-value">185<span class="stat-unit">원</span></div>
+      </div>
+    </div>
+  </a>
+
+  <a class="card" href="https://www.instagram.com/biniping_/reels/" target="_blank">
+    <div class="card-top">
+      <span class="handle">@biniping_</span>
+      <span class="amount">30만원</span>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">CPV</div>
+        <div class="stat-value">5.5<span class="stat-unit">원</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">저장공유단가</div>
+        <div class="stat-value">933<span class="stat-unit">원</span></div>
+      </div>
+    </div>
+  </a>
+
+  <a class="card" href="https://www.instagram.com/heredaegu/reels/" target="_blank">
+    <div class="card-top">
+      <span class="handle">@heredaegu</span>
+      <span class="amount">60만원</span>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">CPV</div>
+        <div class="stat-value">7.5<span class="stat-unit">원</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">저장공유단가</div>
+        <div class="stat-value">926<span class="stat-unit">원</span></div>
+      </div>
+    </div>
+  </a>
+
+  <a class="card" href="https://www.instagram.com/muk_u_young/" target="_blank">
+    <div class="card-top">
+      <span class="handle">@muk_u_young</span>
+      <span class="amount">30만원</span>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">CPV</div>
+        <div class="stat-value">7.6<span class="stat-unit">원</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">저장공유단가</div>
+        <div class="stat-value">317<span class="stat-unit">원</span></div>
+      </div>
+    </div>
+  </a>
+
+  <a class="card" href="https://www.instagram.com/daegu_archive_/" target="_blank">
+    <div class="card-top">
+      <span class="handle">@daegu_archive_</span>
+      <span class="amount">30만원</span>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">CPV</div>
+        <div class="stat-value">4.9<span class="stat-unit">원</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">저장공유단가</div>
+        <div class="stat-value">229<span class="stat-unit">원</span></div>
+      </div>
+    </div>
+  </a>
+
+</div>
+
+<div class="total-row">
+  <span class="total-label">총 비용</span>
+  <span class="total-val">2,500,000원</span>
+</div>
+
+</body>
+</html>
